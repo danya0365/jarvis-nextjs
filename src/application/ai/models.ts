@@ -250,8 +250,8 @@ export const MODEL_OPTIONS: ModelOption[] = [
     pricing: { inputPerMTok: 0, outputPerMTok: 0 },
   },
   {
-    id: "oc/tidepool-alpha-free",
-    label: "Tidepool Alpha Free",
+    id: "oc/seaglass-alpha-free",
+    label: "Seaglass Alpha Free",
     description: "ผ่าน 9router โดน 403 — รอผูกบัญชี (ผ่าน OpenCode เรียกได้)",
     vendor: "9router",
     pricing: { inputPerMTok: 0, outputPerMTok: 0 },
@@ -343,8 +343,8 @@ export const MODEL_OPTIONS: ModelOption[] = [
     pricing: { inputPerMTok: 0, outputPerMTok: 0 },
   },
   {
-    id: "tidepool-alpha-free",
-    label: "Tidepool Alpha Free",
+    id: "seaglass-alpha-free",
+    label: "Seaglass Alpha Free",
     description: "ฟรีชั่วคราวบน OpenCode Zen — context 1M, รองรับ tool",
     vendor: "OpenCode",
     pricing: { inputPerMTok: 0, outputPerMTok: 0 },
